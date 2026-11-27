@@ -39,7 +39,7 @@ La configuración prevista utiliza una webcam conectada directamente al PC como 
 
 ## Galería del desarrollo
 
-Las imágenes muestran hitos reales de trabajo y prototipos. Las capturas con personas se prepararon con el rostro difuminado; no representan certificación de estabilidad ni rendimiento final.
+Las imágenes muestran hitos reales de trabajo y prototipos. Se conserva la composición original de las capturas que se enviaron; únicamente se difuminó el rostro donde aparece una persona. No representan certificación de estabilidad ni rendimiento final.
 
 <table>
 <tr>

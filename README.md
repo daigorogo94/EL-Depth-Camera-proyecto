@@ -39,7 +39,7 @@ La configuración prevista utiliza una webcam conectada directamente al PC como 
 
 ## Galería del desarrollo
 
-Las imágenes muestran hitos de trabajo y prototipos. Las capturas con personas se prepararon con el rostro difuminado; no representan certificación de estabilidad ni rendimiento final.
+Las imágenes muestran hitos reales de trabajo y prototipos. Las capturas con personas se prepararon con el rostro difuminado; no representan certificación de estabilidad ni rendimiento final.
 
 <table>
 <tr>
@@ -50,6 +50,16 @@ Las imágenes muestran hitos de trabajo y prototipos. Las capturas con personas 
 <td width="50%">
 <img src="assets/screenshots/02-phase4-avatar-depth-view.webp" alt="Vista del avatar y mapa de profundidad" width="100%">
 <p><strong>Fase 4 · Avatar y profundidad</strong><br>Integración visual de avatar y mapa de profundidad.</p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="assets/screenshots/03-phase43-live-avatar.webp" alt="Prueba de movimiento del avatar en vivo" width="100%">
+<p><strong>Fase 4.3 · Avatar en vivo</strong><br>Prueba de seguimiento y transferencia de movimiento.</p>
+</td>
+<td width="50%">
+<img src="assets/screenshots/04-modelocero-blockbench-rig.webp" alt="Rig de MODELO_CERO en Blockbench" width="100%">
+<p><strong>MODELO_CERO · Rig de referencia</strong><br>Jerarquía de huesos y estructura del modelo.</p>
 </td>
 </tr>
 </table>

@@ -4,9 +4,17 @@
 
 EL Depth Studio es un proyecto en desarrollo que busca convertir cámaras convencionales y dispositivos Android en una estación accesible de captura de movimiento para animar avatares 3D.
 
-## Visión del proyecto
+## Evolución del proyecto
 
-Facilitar la captura de movimiento corporal sin depender de trajes profesionales de mocap, utilizando una webcam conectada a un PC y cámaras auxiliares Android enlazadas por USB.
+Las siguientes imágenes muestran hitos visuales del desarrollo. Son capturas de trabajo y vistas de prototipo; no representan una certificación de rendimiento final.
+
+![Motor de profundidad y vista de captura — etapa inicial](assets/screenshots/01-phase3-depth-engine.webp)
+
+*Fase 3 — Pruebas iniciales del motor de profundidad y captura. La identidad del usuario de la demostración está difuminada.*
+
+![Vista de avatar y profundidad — fase 4](assets/screenshots/02-phase4-avatar-depth-view.webp)
+
+*Fase 4 — Evolución de la visualización de profundidad y del avatar durante las pruebas. La identidad del usuario está difuminada.*
 
 ## Componentes
 
@@ -30,22 +38,13 @@ EL Depth Studio se encuentra en etapa de desarrollo y validación. La conexión 
 
 La versión de desarrollo contempla una cámara principal conectada al PC y hasta dos cámaras Android auxiliares. La presencia de cámaras auxiliares no significa, por sí sola, que exista triangulación o fusión 3D entre sus imágenes.
 
-## Demostraciones y novedades
-
-Este repositorio público funciona como escaparate del proyecto. Aquí se publicarán:
-
-- Descripción de funciones y objetivos.
-- Capturas de pantalla y demostraciones.
-- Novedades de desarrollo y notas de versión.
-- Información general de disponibilidad comercial.
-
 ## Código y distribución
 
 EL Depth Studio es un producto comercial en desarrollo. **Este repositorio no distribuye el código fuente, instaladores, APK ni compilaciones descargables.** El desarrollo y la compilación se administran en un repositorio privado separado.
 
-## Contacto
+## Novedades y consultas
 
-Para consultas sobre demostraciones, licencias o disponibilidad comercial, utiliza el contacto del titular del proyecto a través de su canal oficial.
+Consulta [NOVEDADES.md](NOVEDADES.md) para conocer el estado público del proyecto. Para demostraciones, licencias o disponibilidad comercial, utiliza el canal de contacto oficial del titular.
 
 ---
 

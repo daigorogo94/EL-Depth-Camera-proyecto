@@ -17,3 +17,10 @@ La prueba física de la webcam dentro de la aplicación, la conexión de los dos
 
 ### Distribución
 Este repositorio público se utiliza exclusivamente como escaparate. No contiene código fuente, APK, instaladores ni compilaciones. El desarrollo y los archivos de trabajo se alojan en el repositorio privado del titular.
+
+
+## Ajuste visual · Minecraft
+
+Se reemplazaron las figuras humanas realistas del banner y del diagrama de arquitectura por un avatar de bloques tipo Steve, sin skin y representado como holograma. El estilo visual mantiene la paleta grafito/cian y la composición limpia del escaparate.
+
+Las capturas de avance se conservan con la composición de pantalla que se recibió. Solo se difuminó el rostro en las capturas donde aparece una persona; no se añadieron modelos ni elementos a esas capturas.

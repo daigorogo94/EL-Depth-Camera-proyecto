@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Captura. Visualiza. Anima.</strong><br>
-  Una plataforma experimental para conectar cámaras convencionales y dispositivos Android con un flujo de captura y seguimiento de avatares 3D.
+  Una herramienta experimental de captura de movimiento para Minecraft, que conecta cámaras convencionales y dispositivos Android con un flujo de seguimiento y animación de avatares cúbicos.
 </p>
 
 ---
@@ -71,6 +71,10 @@ Las imágenes muestran hitos reales de trabajo y prototipos. Las capturas con pe
 </p>
 
 Este repositorio es el **escaparate público** del producto. Presenta su visión, tecnologías generales, imágenes y novedades. El código fuente, los modelos internos, los scripts, los APK y los instaladores se mantienen en un repositorio privado con acceso restringido.
+
+## Identidad Minecraft
+
+El escaparate representa el avatar de referencia como un Steve clásico, cúbico y sin skin, construido visualmente como holograma. El diseño enfatiza la geometría por bloques que corresponde al destino del proyecto, en lugar de usar modelos humanos realistas.
 
 ## Estado de desarrollo
 

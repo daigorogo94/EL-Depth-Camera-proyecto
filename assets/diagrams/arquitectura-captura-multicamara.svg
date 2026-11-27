@@ -33,7 +33,11 @@
  <g><rect x="956" y="462" width="164" height="202" rx="16" fill="#061321" stroke="#b08aff" stroke-width="2"/><text x="976" y="488" fill="#c3a6ff" font-size="15" font-weight="700">AUX 3</text></g>
 </g>
 <!-- simple skeleton cards -->
-<g stroke="#d6e9f1" stroke-width="3" fill="none" stroke-linecap="round"><g transform="translate(662 560)"><circle cy="-34" r="15"/><path d="M0 -19V25M0 -9L-28 12M0 -9L28 12M0 25L-20 63M0 25L20 63"/></g><g transform="translate(850 560)"><circle cy="-34" r="15"/><path d="M0 -19V25M0 -9L-28 12M0 -9L28 12M0 25L-20 63M0 25L20 63"/></g><g transform="translate(1038 560)"><circle cy="-34" r="15"/><path d="M0 -19V25M0 -9L-28 12M0 -9L28 12M0 25L-20 63M0 25L20 63"/></g></g>
+<g stroke="#58d9ec" stroke-width="3" fill="#103247" stroke-linejoin="round">
+ <g transform="translate(662 0)"><rect x="-13" y="503" width="26" height="26" rx="2"/><rect x="-16" y="531" width="32" height="39" rx="2"/><rect x="-27" y="533" width="9" height="37"/><rect x="18" y="533" width="9" height="37"/><rect x="-15" y="572" width="12" height="43"/><rect x="3" y="572" width="12" height="43"/></g>
+ <g transform="translate(850 0)"><rect x="-13" y="503" width="26" height="26" rx="2"/><rect x="-16" y="531" width="32" height="39" rx="2"/><rect x="-27" y="533" width="9" height="37"/><rect x="18" y="533" width="9" height="37"/><rect x="-15" y="572" width="12" height="43"/><rect x="3" y="572" width="12" height="43"/></g>
+ <g transform="translate(1038 0)"><rect x="-13" y="503" width="26" height="26" rx="2"/><rect x="-16" y="531" width="32" height="39" rx="2"/><rect x="-27" y="533" width="9" height="37"/><rect x="18" y="533" width="9" height="37"/><rect x="-15" y="572" width="12" height="43"/><rect x="3" y="572" width="12" height="43"/></g>
+</g>
 <g font-family="Segoe UI,Arial" font-size="10" font-weight="700" fill="#9cb5c7" text-anchor="middle"><text x="662" y="642">VISTA INDEPENDIENTE</text><text x="850" y="642">VISTA INDEPENDIENTE</text><text x="1038" y="642">VISTA INDEPENDIENTE</text></g>
 <text x="580" y="716" fill="#eaf5f8" font-family="Segoe UI,Arial" font-size="21" font-weight="700">Una fuente principal y hasta dos auxiliares</text>
 <text x="580" y="751" fill="#afc6d4" font-family="Segoe UI,Arial" font-size="17">La interfaz mantiene el estado de cada cámara</text>
@@ -43,10 +47,16 @@
 <!-- Output -->
 <rect x="1190" y="340" width="350" height="514" rx="28" fill="#0b1b31" stroke="#9a8eff" stroke-width="2"/>
 <text x="1225" y="383" fill="#b7adff" font-family="Consolas,monospace" font-size="15" font-weight="700">SALIDA VISUAL</text>
-<text x="1225" y="430" fill="#f3f7fb" font-family="Segoe UI,Arial" font-size="26" font-weight="700">MODELO_CERO</text>
-<g stroke="#d3e6ef" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="1365" cy="505" r="32" stroke="#55d9eb" stroke-width="5"/><path d="M1365 537V628M1365 557L1305 582L1280 653M1365 557L1425 582L1450 653M1365 628L1318 650L1302 726L1280 786M1365 628L1412 650L1428 726L1450 786"/></g>
-<g fill="#55d9eb"><circle cx="1365" cy="557" r="8"/><circle cx="1305" cy="582" r="8"/><circle cx="1425" cy="582" r="8"/><circle cx="1365" cy="628" r="8"/><circle cx="1318" cy="650" r="8"/><circle cx="1412" cy="650" r="8"/><circle cx="1302" cy="726" r="8"/><circle cx="1428" cy="726" r="8"/><circle cx="1280" cy="786" r="8"/><circle cx="1450" cy="786" r="8"/></g>
-<text x="1365" y="827" text-anchor="middle" fill="#aebed4" font-family="Consolas,monospace" font-size="12">RIG DE REFERENCIA</text>
+<text x="1225" y="430" fill="#f3f7fb" font-family="Segoe UI,Arial" font-size="26" font-weight="700">AVATAR MINECRAFT</text>
+<g stroke="#57e2f2" stroke-width="4" stroke-linejoin="round" fill="#0a2c42" filter="url(#glow)">
+ <path d="M1322 490L1342 472H1430L1410 490Z" fill="#1d6078"/><path d="M1410 490L1430 472V558L1410 578Z" fill="#12435d"/><rect x="1322" y="490" width="88" height="88" fill="#0d334c"/>
+ <path d="M1320 586L1340 570H1428L1408 586Z" fill="#1d6078"/><path d="M1408 586L1428 570V690L1408 706Z" fill="#12435d"/><rect x="1320" y="586" width="88" height="120" fill="#0d334c"/>
+ <path d="M1284 590L1300 576H1320V695L1304 710H1284Z" fill="#12435d"/><path d="M1410 590L1426 576H1446V695L1430 710H1410Z" fill="#12435d"/>
+ <path d="M1324 708H1364V802L1348 815H1324Z" fill="#0d334c"/><path d="M1368 708H1408V802L1392 815H1368Z" fill="#0d334c"/>
+ <path d="M1366 490V578M1322 534H1410M1364 586V706M1320 646H1408M1332 708V800M1388 708V800" fill="none" stroke="#82f2fa" stroke-opacity=".7" stroke-width="2"/>
+</g>
+<g fill="#8df4fa" stroke="#0b3147" stroke-width="3"><rect x="1360" y="574" width="12" height="12"/><rect x="1300" y="696" width="12" height="12"/><rect x="1420" y="696" width="12" height="12"/><rect x="1338" y="800" width="12" height="12"/><rect x="1382" y="800" width="12" height="12"/></g>
+<text x="1365" y="827" text-anchor="middle" fill="#aebed4" font-family="Consolas,monospace" font-size="12">STEVE · SIN SKIN</text>
 <!-- Scope note -->
 <rect x="60" y="890" width="1480" height="64" rx="18" fill="#081827" stroke="#315b70"/>
 <text x="88" y="916" fill="#62dced" font-family="Consolas,monospace" font-size="14" font-weight="700">NOTA DE ALCANCE</text>

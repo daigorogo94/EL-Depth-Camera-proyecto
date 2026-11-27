@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#071321"/><stop offset="1" stop-color="#0d2034"/></linearGradient>
+ <linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#28c9e8"/><stop offset="1" stop-color="#5ce7ef"/></linearGradient>
+ <linearGradient id="violet" x2="1" y2="1"><stop stop-color="#766de1"/><stop offset="1" stop-color="#c09aff"/></linearGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#1b4055" stroke-opacity=".36"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="980" rx="30" fill="url(#bg)"/><rect width="1600" height="980" rx="30" fill="url(#grid)"/>
+<rect x="60" y="48" width="280" height="44" rx="22" fill="#0c3045" stroke="#35cee8"/>
+<text x="84" y="77" fill="#5de3f3" font-family="Segoe UI,Arial" font-size="17" font-weight="700" letter-spacing="2">ARQUITECTURA · FASE 4.5</text>
+<text x="60" y="168" fill="#f0f6f9" font-family="Segoe UI,Arial" font-size="58" font-weight="700">Captura multicámara,</text>
+<text x="60" y="232" fill="#42d2eb" font-family="Segoe UI,Arial" font-size="58" font-weight="700">un flujo visual claro.</text>
+<text x="64" y="282" fill="#adc4d3" font-family="Segoe UI,Arial" font-size="23">Fuentes independientes hacia una estación de captura y seguimiento.</text>
+<!-- Inputs -->
+<g font-family="Segoe UI,Arial">
+ <g><rect x="60" y="340" width="390" height="154" rx="22" fill="#0b2035" stroke="#30cee8" stroke-width="2"/><rect x="84" y="366" width="54" height="46" rx="13" fill="#103c4d" stroke="#35d6ed"/><text x="111" y="396" text-anchor="middle" fill="#e9fbff" font-size="18" font-weight="700">01</text><text x="158" y="387" fill="#f3f8fb" font-size="20" font-weight="700">CÁMARA PRINCIPAL</text><text x="158" y="425" fill="#b0c8d7" font-size="17">Webcam USB conectada al PC</text><rect x="158" y="449" width="94" height="28" rx="12" fill="#0d384a" stroke="#30cee8"/><text x="205" y="468" text-anchor="middle" fill="#54d9ef" font-size="13" font-weight="700">MAIN</text></g>
+ <g><rect x="60" y="520" width="390" height="154" rx="22" fill="#0b2035" stroke="#679fff" stroke-width="2"/><rect x="84" y="546" width="54" height="46" rx="13" fill="#142e54" stroke="#679fff"/><text x="111" y="576" text-anchor="middle" fill="#e9f1ff" font-size="18" font-weight="700">02</text><text x="158" y="567" fill="#f3f8fb" font-size="20" font-weight="700">ANDROID · AUX 2</text><text x="158" y="605" fill="#b0c8d7" font-size="17">Redmi Pad 2 · USB + ADB</text><rect x="158" y="629" width="94" height="28" rx="12" fill="#142e54" stroke="#679fff"/><text x="205" y="648" text-anchor="middle" fill="#8ebcff" font-size="13" font-weight="700">AUX2</text></g>
+ <g><rect x="60" y="700" width="390" height="154" rx="22" fill="#0b2035" stroke="#b08aff" stroke-width="2"/><rect x="84" y="726" width="54" height="46" rx="13" fill="#30234d" stroke="#b08aff"/><text x="111" y="756" text-anchor="middle" fill="#f4efff" font-size="18" font-weight="700">03</text><text x="158" y="747" fill="#f3f8fb" font-size="20" font-weight="700">ANDROID · AUX 3</text><text x="158" y="785" fill="#b0c8d7" font-size="17">Redmi Note 10 Pro · USB + ADB</text><rect x="158" y="809" width="94" height="28" rx="12" fill="#30234d" stroke="#b08aff"/><text x="205" y="828" text-anchor="middle" fill="#ccb5ff" font-size="13" font-weight="700">AUX3</text></g>
+</g>
+<!-- Arrows -->
+<g fill="none" stroke-width="4"><path d="M450 417H530" stroke="#36d1ec"/><path d="M450 597H530" stroke="#679fff"/><path d="M450 777H530" stroke="#b08aff"/></g>
+<g><path d="M530 417l-15 -10v20z" fill="#36d1ec"/><path d="M530 597l-15 -10v20z" fill="#679fff"/><path d="M530 777l-15 -10v20z" fill="#b08aff"/></g>
+<!-- Studio -->
+<rect x="550" y="340" width="600" height="514" rx="28" fill="#08192a" stroke="#43d6ec" stroke-width="3"/>
+<rect x="578" y="366" width="544" height="62" rx="16" fill="#102e45" stroke="#226d88"/>
+<rect x="602" y="384" width="38" height="27" rx="4" fill="none" stroke="#59e0f0" stroke-width="3"/><path d="M621 411v9m-10 0h20" stroke="#59e0f0" stroke-width="3"/>
+<text x="660" y="393" fill="#f2f8fa" font-family="Segoe UI,Arial" font-size="25" font-weight="700">EL DEPTH STUDIO</text>
+<text x="660" y="416" fill="#5bd9ed" font-family="Segoe UI,Arial" font-size="13" font-weight="700" letter-spacing="2">CAPTURA · SEGUIMIENTO · AVATAR</text>
+<g font-family="Segoe UI,Arial">
+ <g><rect x="580" y="462" width="164" height="202" rx="16" fill="#061321" stroke="#31cbe6" stroke-width="2"/><text x="600" y="488" fill="#51d7ed" font-size="15" font-weight="700">MAIN</text></g>
+ <g><rect x="768" y="462" width="164" height="202" rx="16" fill="#061321" stroke="#679fff" stroke-width="2"/><text x="788" y="488" fill="#8bb9ff" font-size="15" font-weight="700">AUX 2</text></g>
+ <g><rect x="956" y="462" width="164" height="202" rx="16" fill="#061321" stroke="#b08aff" stroke-width="2"/><text x="976" y="488" fill="#c3a6ff" font-size="15" font-weight="700">AUX 3</text></g>
+</g>
+<!-- simple skeleton cards -->
+<g stroke="#d6e9f1" stroke-width="3" fill="none" stroke-linecap="round"><g transform="translate(662 560)"><circle cy="-34" r="15"/><path d="M0 -19V25M0 -9L-28 12M0 -9L28 12M0 25L-20 63M0 25L20 63"/></g><g transform="translate(850 560)"><circle cy="-34" r="15"/><path d="M0 -19V25M0 -9L-28 12M0 -9L28 12M0 25L-20 63M0 25L20 63"/></g><g transform="translate(1038 560)"><circle cy="-34" r="15"/><path d="M0 -19V25M0 -9L-28 12M0 -9L28 12M0 25L-20 63M0 25L20 63"/></g></g>
+<g font-family="Segoe UI,Arial" font-size="10" font-weight="700" fill="#9cb5c7" text-anchor="middle"><text x="662" y="642">VISTA INDEPENDIENTE</text><text x="850" y="642">VISTA INDEPENDIENTE</text><text x="1038" y="642">VISTA INDEPENDIENTE</text></g>
+<text x="580" y="716" fill="#eaf5f8" font-family="Segoe UI,Arial" font-size="21" font-weight="700">Una fuente principal y hasta dos auxiliares</text>
+<text x="580" y="751" fill="#afc6d4" font-family="Segoe UI,Arial" font-size="17">La interfaz mantiene el estado de cada cámara</text>
+<text x="580" y="779" fill="#afc6d4" font-family="Segoe UI,Arial" font-size="17">y organiza 1, 2 o 3 paneles según la selección.</text>
+<rect x="580" y="806" width="540" height="32" rx="10" fill="#123847" stroke="#2d9eaf"/>
+<text x="850" y="827" text-anchor="middle" fill="#6ce1f0" font-family="Consolas,monospace" font-size="13" font-weight="700">ELDC/1 · ADB REVERSE · USB</text>
+<!-- Output -->
+<rect x="1190" y="340" width="350" height="514" rx="28" fill="#0b1b31" stroke="#9a8eff" stroke-width="2"/>
+<text x="1225" y="383" fill="#b7adff" font-family="Consolas,monospace" font-size="15" font-weight="700">SALIDA VISUAL</text>
+<text x="1225" y="430" fill="#f3f7fb" font-family="Segoe UI,Arial" font-size="26" font-weight="700">MODELO_CERO</text>
+<g stroke="#d3e6ef" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="1365" cy="505" r="32" stroke="#55d9eb" stroke-width="5"/><path d="M1365 537V628M1365 557L1305 582L1280 653M1365 557L1425 582L1450 653M1365 628L1318 650L1302 726L1280 786M1365 628L1412 650L1428 726L1450 786"/></g>
+<g fill="#55d9eb"><circle cx="1365" cy="557" r="8"/><circle cx="1305" cy="582" r="8"/><circle cx="1425" cy="582" r="8"/><circle cx="1365" cy="628" r="8"/><circle cx="1318" cy="650" r="8"/><circle cx="1412" cy="650" r="8"/><circle cx="1302" cy="726" r="8"/><circle cx="1428" cy="726" r="8"/><circle cx="1280" cy="786" r="8"/><circle cx="1450" cy="786" r="8"/></g>
+<text x="1365" y="827" text-anchor="middle" fill="#aebed4" font-family="Consolas,monospace" font-size="12">RIG DE REFERENCIA</text>
+<!-- Scope note -->
+<rect x="60" y="890" width="1480" height="64" rx="18" fill="#081827" stroke="#315b70"/>
+<text x="88" y="916" fill="#62dced" font-family="Consolas,monospace" font-size="14" font-weight="700">NOTA DE ALCANCE</text>
+<text x="88" y="940" fill="#e2edf2" font-family="Segoe UI,Arial" font-size="18" font-weight="700">Las cámaras Android son auxiliares en esta fase.</text>
+<text x="825" y="940" fill="#b6c7d2" font-family="Segoe UI,Arial" font-size="16">Aún no se implementa triangulación ni fusión geométrica 3D calibrada.</text>
+</svg>

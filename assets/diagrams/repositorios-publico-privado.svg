@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#071321"/><stop offset="1" stop-color="#0c1d32"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#21465b" stroke-opacity=".3"/></pattern><linearGradient id="pub" x2="1" y2="1"><stop stop-color="#0d3447"/><stop offset="1" stop-color="#0a2236"/></linearGradient><linearGradient id="priv" x2="1" y2="1"><stop stop-color="#201f43"/><stop offset="1" stop-color="#101d36"/></linearGradient></defs>
+<rect width="1600" height="820" rx="30" fill="url(#bg)"/><rect width="1600" height="820" rx="30" fill="url(#grid)"/>
+<rect x="62" y="50" width="335" height="44" rx="22" fill="#10364a" stroke="#37cde6"/><text x="86" y="79" fill="#73e5f4" font-family="Consolas,monospace" font-size="16" font-weight="700" letter-spacing="1.5">ESTRUCTURA DEL PROYECTO</text>
+<text x="62" y="173" fill="#f0f6f9" font-family="Segoe UI,Arial" font-size="59" font-weight="700">Dos repositorios.</text><text x="62" y="240" fill="#43d1eb" font-family="Segoe UI,Arial" font-size="59" font-weight="700">Dos responsabilidades.</text>
+<text x="66" y="291" fill="#afc6d5" font-family="Segoe UI,Arial" font-size="23">Una presentación pública cuidada. Un entorno privado para construir.</text>
+<!-- left public -->
+<rect x="62" y="350" width="700" height="350" rx="30" fill="url(#pub)" stroke="#3dd2e9" stroke-width="3"/>
+<rect x="96" y="382" width="172" height="48" rx="16" fill="#104b5a" stroke="#54d8e9"/><text x="182" y="412" fill="#8ff0f7" text-anchor="middle" font-family="Consolas,monospace" font-size="18" font-weight="700">PÚBLICO</text>
+<text x="96" y="481" fill="#f4f8fb" font-family="Segoe UI,Arial" font-size="29" font-weight="700">EL-Depth-Camera-proyecto</text>
+<text x="96" y="525" fill="#6de1ef" font-family="Segoe UI,Arial" font-size="21" font-weight="700">Escaparate comercial</text>
+<g font-family="Segoe UI,Arial" font-size="20" fill="#c4d5df"><circle cx="109" cy="565" r="7" fill="#4ad8eb"/><text x="135" y="572">Presentación del producto</text><circle cx="109" cy="602" r="7" fill="#4ad8eb"/><text x="135" y="609">Capturas y material visual</text><circle cx="109" cy="639" r="7" fill="#4ad8eb"/><text x="135" y="646">Tecnologías a nivel general, avances y novedades</text><circle cx="109" cy="676" r="7" fill="#4ad8eb"/><text x="135" y="683">Información de contacto y futuras licencias</text></g>
+<!-- right private -->
+<rect x="838" y="350" width="700" height="350" rx="30" fill="url(#priv)" stroke="#a08cff" stroke-width="3"/>
+<rect x="872" y="382" width="172" height="48" rx="16" fill="#3a2d63" stroke="#ad9aff"/><text x="958" y="412" fill="#d9cbff" text-anchor="middle" font-family="Consolas,monospace" font-size="18" font-weight="700">PRIVADO</text>
+<text x="872" y="481" fill="#f4f8fb" font-family="Segoe UI,Arial" font-size="29" font-weight="700">EL-Depth-Camera</text>
+<text x="872" y="525" fill="#beaaff" font-family="Segoe UI,Arial" font-size="21" font-weight="700">Entorno de desarrollo</text>
+<g font-family="Segoe UI,Arial" font-size="20" fill="#c4d5df"><circle cx="885" cy="565" r="7" fill="#ad98ff"/><text x="911" y="572">Código fuente de Windows y Android</text><circle cx="885" cy="602" r="7" fill="#ad98ff"/><text x="911" y="609">Pruebas, modelos y recursos de trabajo</text><circle cx="885" cy="639" r="7" fill="#ad98ff"/><text x="911" y="646">Compilación en la nube y documentación técnica</text><circle cx="885" cy="676" r="7" fill="#ad98ff"/><text x="911" y="683">Historial de correcciones y versiones</text></g>
+<!-- relationship marker -->
+<rect x="742" y="501" width="116" height="54" rx="18" fill="#091b2d" stroke="#5f94af" stroke-width="2"/><text x="800" y="538" text-anchor="middle" fill="#78dfed" font-family="Segoe UI,Arial" font-size="34" font-weight="700">↔</text>
+<rect x="62" y="738" width="1476" height="54" rx="16" fill="#071827" stroke="#315a70"/><text x="800" y="773" text-anchor="middle" fill="#e0edf3" font-family="Segoe UI,Arial" font-size="21" font-weight="700">El escaparate nunca contiene código fuente, APK ni instaladores.</text>
+</svg>

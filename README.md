@@ -1,51 +1,78 @@
-# EL Depth Studio
+# EL Depth Camera · EL Depth Studio
 
-**Sistema de captura de movimiento para animación de avatares 3D.**
+<p align="center">
+  <img src="assets/branding/el-depth-studio-hero.svg" alt="EL Depth Studio — captura de movimiento en tiempo real" width="100%">
+</p>
 
-EL Depth Studio es un proyecto en desarrollo que busca convertir cámaras convencionales y dispositivos Android en una estación accesible de captura de movimiento para animar avatares 3D.
-
-## Evolución del proyecto
-
-Las siguientes imágenes muestran hitos visuales del desarrollo. Son capturas de trabajo y vistas de prototipo; no representan una certificación de rendimiento final.
-
-![Motor de profundidad y vista de captura — etapa inicial](assets/screenshots/01-phase3-depth-engine.webp)
-
-*Fase 3 — Pruebas iniciales del motor de profundidad y captura. La identidad del usuario de la demostración está difuminada.*
-
-![Vista de avatar y profundidad — fase 4](assets/screenshots/02-phase4-avatar-depth-view.webp)
-
-*Fase 4 — Evolución de la visualización de profundidad y del avatar durante las pruebas. La identidad del usuario está difuminada.*
-
-## Componentes
-
-- **EL Depth Studio para Windows:** entorno de captura, visualización y retargeting de movimiento hacia un avatar 3D.
-- **EL Depth Camera para Android:** aplicación complementaria para utilizar teléfonos y tablets como cámaras auxiliares.
-- **Sistema de marcadores:** herramientas de referencia visual ArUco para pruebas y seguimiento experimental.
-- **Avatar MODELO_CERO:** modelo de referencia para validar la jerarquía del rig y la transferencia de movimiento.
-
-## Funciones en desarrollo
-
-- Captura con webcam USB conectada al PC.
-- Distribución visual de una, dos o tres fuentes de cámara.
-- Conexión de dispositivos Android por USB mediante ADB.
-- Vista previa individual y estado de conexión por cámara.
-- Seguimiento corporal y pruebas con marcadores.
-- Animación de avatares 3D.
-
-## Estado actual
-
-EL Depth Studio se encuentra en etapa de desarrollo y validación. La conexión física simultánea de todas las cámaras, la estabilidad prolongada y la reconstrucción geométrica 3D multicámara todavía requieren pruebas y evolución.
-
-La versión de desarrollo contempla una cámara principal conectada al PC y hasta dos cámaras Android auxiliares. La presencia de cámaras auxiliares no significa, por sí sola, que exista triangulación o fusión 3D entre sus imágenes.
-
-## Código y distribución
-
-EL Depth Studio es un producto comercial en desarrollo. **Este repositorio no distribuye el código fuente, instaladores, APK ni compilaciones descargables.** El desarrollo y la compilación se administran en un repositorio privado separado.
-
-## Novedades y consultas
-
-Consulta [NOVEDADES.md](NOVEDADES.md) para conocer el estado público del proyecto. Para demostraciones, licencias o disponibilidad comercial, utiliza el canal de contacto oficial del titular.
+<p align="center">
+  <strong>Captura. Visualiza. Anima.</strong><br>
+  Una plataforma experimental para conectar cámaras convencionales y dispositivos Android con un flujo de captura y seguimiento de avatares 3D.
+</p>
 
 ---
 
-© 2026 EL Depth Studio. Todos los derechos reservados.
+## Visión del proyecto
+
+**EL Depth Studio** es el entorno de escritorio para captura y seguimiento corporal. **EL Depth Camera** es su aplicación complementaria para utilizar teléfonos y tablets Android como fuentes de vídeo auxiliares.
+
+El objetivo es construir una herramienta flexible para experimentar con captura de movimiento, marcadores visuales y animación de modelos 3D sin depender exclusivamente de equipamiento especializado.
+
+## Arquitectura de captura
+
+<p align="center">
+  <img src="assets/diagrams/arquitectura-captura-multicamara.svg" alt="Arquitectura de captura con cámara principal y cámaras Android auxiliares" width="100%">
+</p>
+
+La configuración prevista utiliza una webcam conectada directamente al PC como cámara principal y hasta dos dispositivos Android conectados por USB mediante ADB Reverse. La aplicación organiza sus paneles de acuerdo con la cantidad de cámaras seleccionada y mantiene estados independientes para cada fuente.
+
+**Alcance técnico actual:** las cámaras Android son auxiliares en esta fase. La recepción de varios flujos y las pruebas con marcadores no equivalen a reconstrucción geométrica 3D: todavía no se implementa calibración, triangulación ni fusión espacial multicámara.
+
+## Componentes principales
+
+| Componente | Tecnologías | Propósito |
+|---|---|---|
+| EL Depth Studio · Windows | Python, PySide6, OpenCV | Captura, visualización y seguimiento |
+| EL Depth Camera · Android | Kotlin, CameraX | Captura de vídeo móvil |
+| Transporte USB | ADB Reverse, protocolo ELDC/1 | Envío local de fotogramas al PC |
+| Seguimiento experimental | MediaPipe, ArUco | Referencias corporales y marcadores |
+| Avatar de referencia | Blockbench · MODELO_CERO | Validación del rig y retargeting |
+
+## Galería del desarrollo
+
+Las imágenes muestran hitos de trabajo y prototipos. Las capturas con personas se prepararon con el rostro difuminado; no representan certificación de estabilidad ni rendimiento final.
+
+<table>
+<tr>
+<td width="50%">
+<img src="assets/screenshots/01-phase3-depth-engine.webp" alt="Prueba inicial de profundidad" width="100%">
+<p><strong>Fase 3 · Motor de profundidad</strong><br>Primeras pruebas de captura y visualización.</p>
+</td>
+<td width="50%">
+<img src="assets/screenshots/02-phase4-avatar-depth-view.webp" alt="Vista del avatar y mapa de profundidad" width="100%">
+<p><strong>Fase 4 · Avatar y profundidad</strong><br>Integración visual de avatar y mapa de profundidad.</p>
+</td>
+</tr>
+</table>
+
+## Organización y distribución
+
+<p align="center">
+  <img src="assets/diagrams/repositorios-publico-privado.svg" alt="Separación entre repositorio público de presentación y repositorio privado de desarrollo" width="100%">
+</p>
+
+Este repositorio es el **escaparate público** del producto. Presenta su visión, tecnologías generales, imágenes y novedades. El código fuente, los modelos internos, los scripts, los APK y los instaladores se mantienen en un repositorio privado con acceso restringido.
+
+## Estado de desarrollo
+
+La versión de escritorio Fase 4.5 incorpora una cuadrícula para 1, 2 o 3 fuentes, enumeración de cámaras de Windows y un puente USB Android. Las verificaciones locales del protocolo ELDC/1 (un flujo y dos flujos simulados) y del rig MODELO_CERO han pasado.
+
+Quedan pendientes la prueba de la webcam dentro de la aplicación en el equipo objetivo, la transmisión con dispositivos Android físicos, el funcionamiento simultáneo prolongado y el desarrollo de una futura solución de reconstrucción espacial multicámara.
+
+Consulta [NOVEDADES](NOVEDADES.md) para conocer los avances públicos.
+
+---
+
+<p align="center">
+  <strong>EL Depth Camera / EL Depth Studio</strong><br>
+  <sub>Un proyecto de investigación y desarrollo de Entertainment LAND · © 2026</sub>
+</p>

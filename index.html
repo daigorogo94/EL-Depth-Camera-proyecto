@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071019">
+  <meta name="description" content="EL Depth Camera / EL Depth Studio: proyecto experimental de captura de movimiento y profundidad para avatares cúbicos de Minecraft.">
+  <meta property="og:title" content="EL Depth Camera · Entertainment LAND">
+  <meta property="og:description" content="Captura, visualiza y prepara movimiento para avatares cúbicos de Minecraft.">
+  <meta property="og:type" content="website">
+  <title>EL Depth Camera · Entertainment LAND</title>
+  <link rel="icon" href="assets/branding/el-mark.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:dark;--bg:#060c13;--panel:#0b1722;--panel2:#0e1f2d;--line:#214252;--text:#edf7fa;--muted:#a9bdc8;--lime:#b6ff32;--cyan:#49d8ed;--violet:#ad91ff;--max:1180px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#102b38 0,transparent 34%),linear-gradient(180deg,#071019,#050a10 72%);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit}img{max-width:100%;display:block}button{font:inherit}
+    .wrap{width:min(calc(100% - 40px),var(--max));margin-inline:auto}
+    .skip{position:absolute;left:-9999px;top:auto}.skip:focus{left:16px;top:16px;z-index:30;background:#fff;color:#000;padding:10px}
+    .topbar{position:sticky;top:0;z-index:20;background:#071019eF;border-bottom:1px solid #254252;backdrop-filter:blur(16px)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:850;letter-spacing:.02em}
+    .brand-mark{width:38px;height:38px;border:1px solid #65d9e8;border-radius:11px;display:grid;place-items:center;color:var(--lime);font-size:21px;font-weight:900;box-shadow:0 0 24px #39d5e733}
+    .brand span span{color:var(--lime)}
+    .nav-links{display:flex;align-items:center;gap:22px}
+    .nav-links a{font-size:.88rem;color:#c3d2da;text-decoration:none}.nav-links a:hover{color:var(--lime)}
+    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:11px 17px;border-radius:12px;background:var(--lime);color:#101807;font-weight:850;text-decoration:none;border:1px solid var(--lime);box-shadow:0 5px 24px #b6ff3220;transition:transform .2s,box-shadow .2s}
+    .nav-cta:hover,.button:hover{transform:translateY(-2px);box-shadow:0 8px 30px #b6ff3240}
+    .button.secondary{background:transparent;color:var(--text);border-color:#3a6778;box-shadow:none}
+    .menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:10px}
+    .hero{padding:78px 0 54px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:42px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #466a35;background:#152414;color:#d4ff9a;border-radius:999px;padding:6px 12px;font-size:.77rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .pulse{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+    h1{font-size:clamp(2.7rem,6vw,5.1rem);line-height:.99;letter-spacing:-.065em;margin:23px 0 18px}
+    h1 em{font-style:normal;color:var(--lime)}
+    .lead{font-size:clamp(1.05rem,1.6vw,1.22rem);color:#c1d1d8;max-width:650px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+    .micro-note{font-size:.85rem;color:var(--muted)}
+    .hero-art{position:relative}
+    .hero-art:before{content:"";position:absolute;inset:12% 8%;background:#12c8e8;filter:blur(70px);opacity:.14;z-index:-1}
+    .hero-art img{width:100%;border:1px solid #3b899a;border-radius:22px;box-shadow:0 24px 80px #0009}
+    .quickfacts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:45px}
+    .fact{border-top:1px solid #315565;padding:15px 4px}
+    .fact strong{display:block;color:var(--lime);font-size:1.3rem}
+    .fact span{font-size:.82rem;color:var(--muted)}
+    section{padding:78px 0}
+    .section-head{max-width:760px;margin-bottom:30px}
+    .kicker{color:var(--lime);font-weight:850;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.07;letter-spacing:-.045em;margin:10px 0 13px}
+    .section-head p{color:var(--muted);margin:0;font-size:1.03rem}
+    .grid{display:grid;gap:16px}
+    .feature-grid{grid-template-columns:repeat(3,1fr)}
+    .card{background:linear-gradient(145deg,#102332d9,#09141e);border:1px solid var(--line);border-radius:18px;padding:23px;min-width:0}
+    .card .symbol{width:42px;height:42px;border:1px solid #4b7a42;border-radius:12px;display:grid;place-items:center;color:var(--lime);font-size:1.3rem;margin-bottom:16px;background:#152414}
+    .card h3{margin:0 0 8px;font-size:1.08rem}
+    .card p{margin:0;color:var(--muted);font-size:.93rem}
+    .flow{grid-template-columns:repeat(5,1fr);align-items:stretch}
+    .step{position:relative;text-align:center;padding:20px 14px}
+    .step:not(:last-child):after{content:"→";position:absolute;right:-15px;top:45px;color:var(--lime);font-size:1.5rem;font-weight:900;z-index:2}
+    .step-number{display:grid;place-items:center;width:45px;height:45px;border-radius:14px;margin:0 auto 13px;background:#142b34;border:1px solid #3d7582;color:var(--cyan);font-weight:900}
+    .step h3{font-size:.98rem}.step p{font-size:.84rem}
+    .architecture{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+    .diagram{border:1px solid #315b6a;border-radius:20px;overflow:hidden;background:#08131d}
+    .diagram img{width:100%}
+    .architecture-copy ul,.plain-list{padding-left:20px;color:var(--muted)}
+    .architecture-copy li,.plain-list li{margin:9px 0}
+    .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+    .tag{font-size:.78rem;padding:6px 10px;border-radius:999px;border:1px solid #315565;background:#0d1b27;color:#c9dce4}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .shot{overflow:hidden;padding:0}
+    .shot a{display:block;text-decoration:none}
+    .shot img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#03080d;border-bottom:1px solid var(--line)}
+    .shot-copy{padding:17px 19px}
+    .shot-copy strong{display:block}.shot-copy span{font-size:.86rem;color:var(--muted)}
+    .status-grid{grid-template-columns:1fr 1fr}
+    .status-label{display:inline-flex;padding:5px 10px;border-radius:999px;background:#19331c;color:#d8ffb0;border:1px solid #507b3b;font-size:.77rem;font-weight:850}
+    .status-label.pending{background:#2b2414;color:#ffe4a8;border-color:#7c6130}
+    .status-label.future{background:#1d1a32;color:#d9ccff;border-color:#594b87}
+    .milestone{display:flex;gap:13px;align-items:flex-start;padding:14px 0;border-bottom:1px solid #203947}
+    .milestone:last-child{border-bottom:0}
+    .check{flex:0 0 24px;width:24px;height:24px;display:grid;place-items:center;border-radius:8px;background:#1d381d;color:var(--lime);font-weight:900}
+    .check.wait{background:#332a19;color:#ffd978}
+    .milestone strong{display:block}.milestone small{display:block;color:var(--muted);margin-top:3px}
+    .callout{border:1px solid #58743b;background:linear-gradient(120deg,#172719,#0c1b20);border-radius:18px;padding:24px}
+    .callout strong{color:#dfffac}
+    .repo-panel{display:flex;align-items:center;justify-content:space-between;gap:26px;background:linear-gradient(120deg,#13251a,#0b1923 68%);border:1px solid #526f3e;border-radius:22px;padding:30px}
+    .repo-panel h3{margin:0 0 6px;font-size:1.4rem}.repo-panel p{margin:0;color:var(--muted)}
+    .repo-panel .button{white-space:nowrap}
+    .faq details{border-bottom:1px solid #254151;padding:17px 0}
+    .faq summary{font-weight:800;cursor:pointer}.faq details p{color:var(--muted);max-width:820px}
+    footer{border-top:1px solid #1d3643;padding:32px 0 45px;color:var(--muted);font-size:.87rem}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .footer-inner a{color:var(--lime);text-decoration:none}
+    .lightbox{position:fixed;inset:0;z-index:50;background:#000e;display:none;place-items:center;padding:24px}
+    .lightbox.open{display:grid}.lightbox img{max-width:min(1200px,94vw);max-height:86vh;border:1px solid #60cddd;border-radius:12px}
+    .lightbox button{position:absolute;right:22px;top:18px;background:#11212c;color:#fff;border:1px solid #6a8995;border-radius:10px;padding:9px 13px;cursor:pointer}
+    :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+    @media(max-width:900px){.hero-grid,.architecture{grid-template-columns:1fr}.hero-art{max-width:760px}.feature-grid{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:repeat(3,1fr)}.step:nth-child(3):after{display:none}}
+    @media(max-width:650px){.wrap{width:min(calc(100% - 28px),var(--max))}.nav{height:64px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:64px;left:0;right:0;padding:17px 22px 22px;background:#071019;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.nav-links.open{display:flex}.nav-cta{justify-content:center}.hero{padding:50px 0 35px}.quickfacts{gap:9px}.fact strong{font-size:1.1rem}.fact span{font-size:.75rem}section{padding:58px 0}.feature-grid,.gallery,.status-grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.step:nth-child(2):after,.step:nth-child(4):after{display:none}.step:not(:last-child):after{right:-11px}.repo-panel,.footer-inner{align-items:flex-start;flex-direction:column}.repo-panel .button{white-space:normal;width:100%}.card{padding:19px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="EL Depth Camera, inicio"><span class="brand-mark">EL</span><span>ENTERTAINMENT <span>LAND</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menú ☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <a href="#proyecto">Proyecto</a><a href="#flujo">Funcionamiento</a><a href="#arquitectura">Arquitectura</a><a href="#galeria">Avances</a><a href="#estado">Estado</a>
+      <a class="nav-cta" href="https://github.com/daigorogo94/EL-Depth-Camera-proyecto" target="_blank" rel="noopener">Ver en GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow"><span class="pulse"></span> Investigación y desarrollo · Minecraft</span>
+          <h1>Del movimiento real a un <em>avatar cúbico.</em></h1>
+          <p class="lead">EL Depth Camera / EL Depth Studio es un proyecto experimental de Entertainment LAND que explora la captura de vídeo, profundidad y movimiento para preparar animaciones de avatares con geometría tipo Minecraft.</p>
+          <div class="hero-actions">
+            <a class="button" href="#flujo">Explorar el proyecto ↓</a>
+            <a class="button secondary" href="https://github.com/daigorogo94/EL-Depth-Camera-proyecto" target="_blank" rel="noopener">Repositorio público ↗</a>
+          </div>
+          <p class="micro-note">Escaparate público de presentación. El código fuente, APK y compilaciones no se distribuyen en este repositorio.</p>
+          <div class="quickfacts">
+            <div class="fact"><strong>Windows</strong><span>Aplicación de escritorio</span></div>
+            <div class="fact"><strong>Android</strong><span>Cámaras auxiliares en desarrollo</span></div>
+            <div class="fact"><strong>1 + 2</strong><span>Una cámara principal y hasta dos auxiliares previstas</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/branding/el-depth-studio-hero.svg" alt="Avatar cúbico tipo Steve representado como holograma azul en el banner de EL Depth Studio">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyecto">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">01 · Visión</span><h2>Una herramienta experimental, con destino Minecraft</h2><p>La meta es conectar fuentes de vídeo convencionales con un flujo de captura y seguimiento que pueda alimentar avatares cúbicos. La presentación utiliza a Steve sin skin como referencia visual del destino del proyecto.</p></div>
+      <div class="grid feature-grid">
+        <article class="card"><div class="symbol">◉</div><h3>Captura de vídeo</h3><p>Una webcam conectada al PC actúa como fuente principal. La aplicación organiza las fuentes en paneles independientes.</p></article>
+        <article class="card"><div class="symbol">▦</div><h3>Profundidad y marcadores</h3><p>El proyecto contempla visualización de profundidad y experimentación con MediaPipe y marcadores ArUco.</p></article>
+        <article class="card"><div class="symbol">⬡</div><h3>Avatar por bloques</h3><p>La referencia visual es un avatar cúbico sin skin. El rig MODELO_CERO sirve para validar jerarquía y retargeting.</p></article>
+        <article class="card"><div class="symbol">⌁</div><h3>Fuentes auxiliares Android</h3><p>La arquitectura prevé teléfonos o tablets conectados por USB mediante ADB Reverse. La validación física sigue pendiente.</p></article>
+        <article class="card"><div class="symbol">⇄</div><h3>Transporte local ELDC/1</h3><p>El protocolo organiza el envío de fotogramas entre las fuentes Android y la aplicación de escritorio.</p></article>
+        <article class="card"><div class="symbol">◇</div><h3>Integración futura</h3><p>El objetivo de uso incluye plugins, mods o datapacks, pero la integración completa con Minecraft aún no está implementada.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flujo">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">02 · Flujo conceptual</span><h2>De la cámara al personaje</h2><p>Este es el flujo de trabajo previsto. No significa que todas las etapas estén ya integradas en una versión final.</p></div>
+      <div class="grid flow">
+        <article class="card step"><div class="step-number">01</div><h3>Captura</h3><p>Webcam principal y fuentes auxiliares previstas.</p></article>
+        <article class="card step"><div class="step-number">02</div><h3>Profundidad</h3><p>Visualización y procesamiento experimental de datos.</p></article>
+        <article class="card step"><div class="step-number">03</div><h3>Seguimiento</h3><p>Pose, referencias corporales y marcadores.</p></article>
+        <article class="card step"><div class="step-number">04</div><h3>Rig cúbico</h3><p>Transferencia de movimiento al avatar de referencia.</p></article>
+        <article class="card step"><div class="step-number">05</div><h3>Uso en juego</h3><p>Integración futura con el ecosistema Minecraft.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="arquitectura">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">03 · Arquitectura</span><h2>Una fuente principal y cámaras auxiliares</h2><p>La configuración documentada separa la webcam del PC de los dispositivos Android. Cada fuente conserva su estado y su panel visual.</p></div>
+      <div class="architecture">
+        <div class="diagram"><img src="assets/diagrams/arquitectura-captura-multicamara.svg" alt="Diagrama de arquitectura: cámara principal, dos cámaras Android auxiliares, EL Depth Studio y salida visual cúbica"></div>
+        <div class="architecture-copy">
+          <h3>Componentes documentados</h3>
+          <ul>
+            <li><strong>Escritorio:</strong> Python, PySide6 y OpenCV.</li>
+            <li><strong>Android:</strong> Kotlin y CameraX.</li>
+            <li><strong>Transporte USB:</strong> ADB Reverse y protocolo ELDC/1.</li>
+            <li><strong>Seguimiento experimental:</strong> MediaPipe y ArUco.</li>
+            <li><strong>Avatar de referencia:</strong> Blockbench y MODELO_CERO.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Windows</span><span class="tag">Android</span><span class="tag">USB / ADB</span><span class="tag">OpenCV</span><span class="tag">Minecraft</span></div>
+          <p class="micro-note">Las cámaras Android son auxiliares en esta fase. No se ha documentado calibración, triangulación ni fusión geométrica 3D multicámara.</p>
+          <a class="button secondary" href="docs/ALCANCE-Y-ROADMAP.md">Leer alcance y hoja de ruta ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">04 · Desarrollo real</span><h2>Capturas del avance</h2><p>Se conservan las imágenes originales compartidas para documentar el trabajo. En las capturas donde aparece una persona, se difuminó únicamente el rostro.</p></div>
+      <div class="grid gallery">
+        <article class="card shot"><a class="shot-link" href="assets/screenshots/01-phase3-depth-engine.webp"><img src="assets/screenshots/01-phase3-depth-engine.webp" loading="lazy" alt="Prueba inicial del motor de profundidad"><div class="shot-copy"><strong>Fase 3 · Motor de profundidad</strong><span>Primeras pruebas de captura y visualización.</span></div></a></article>
+        <article class="card shot"><a class="shot-link" href="assets/screenshots/02-phase4-avatar-depth-view.webp"><img src="assets/screenshots/02-phase4-avatar-depth-view.webp" loading="lazy" alt="Vista del avatar y mapa de profundidad"><div class="shot-copy"><strong>Fase 4 · Avatar y profundidad</strong><span>Integración visual de avatar y mapa de profundidad.</span></div></a></article>
+        <article class="card shot"><a class="shot-link" href="assets/screenshots/03-phase43-live-avatar.webp"><img src="assets/screenshots/03-phase43-live-avatar.webp" loading="lazy" alt="Prueba del avatar en vivo"><div class="shot-copy"><strong>Fase 4.3 · Avatar en vivo</strong><span>Prueba de seguimiento y transferencia de movimiento.</span></div></a></article>
+        <article class="card shot"><a class="shot-link" href="assets/screenshots/04-modelocero-blockbench-rig.webp"><img src="assets/screenshots/04-modelocero-blockbench-rig.webp" loading="lazy" alt="Rig MODELO_CERO en Blockbench"><div class="shot-copy"><strong>MODELO_CERO · Rig de referencia</strong><span>Jerarquía de huesos y estructura del modelo.</span></div></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="estado">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">05 · Transparencia técnica</span><h2>Estado del proyecto</h2><p>Resumen basado en la documentación pública disponible. El estado se presenta por hitos verificables, no mediante un porcentaje estimado.</p></div>
+      <div class="grid status-grid">
+        <article class="card">
+          <span class="status-label">Incorporado en la Fase 4.5</span>
+          <h3>Avances documentados</h3>
+          <div class="milestone"><span class="check">✓</span><div><strong>Interfaz para 1, 2 o 3 fuentes</strong><small>La cuadrícula adapta sus paneles a la cantidad seleccionada.</small></div></div>
+          <div class="milestone"><span class="check">✓</span><div><strong>Enumeración de cámaras Windows</strong><small>Soporte incorporado en la versión de escritorio documentada.</small></div></div>
+          <div class="milestone"><span class="check">✓</span><div><strong>Puente USB Android</strong><small>Integración del flujo mediante ADB Reverse y protocolo ELDC/1.</small></div></div>
+          <div class="milestone"><span class="check">✓</span><div><strong>Pruebas locales y rig</strong><small>Verificaciones de uno y dos flujos simulados y validación del rig MODELO_CERO reportadas como satisfactorias.</small></div></div>
+        </article>
+        <article class="card">
+          <span class="status-label pending">Validación pendiente</span>
+          <h3>Próximas pruebas necesarias</h3>
+          <div class="milestone"><span class="check wait">○</span><div><strong>Webcam física en el equipo objetivo</strong><small>Comprobar captura dentro de la aplicación real.</small></div></div>
+          <div class="milestone"><span class="check wait">○</span><div><strong>Dispositivos Android físicos</strong><small>Verificar transmisión desde teléfonos o tablets conectados.</small></div></div>
+          <div class="milestone"><span class="check wait">○</span><div><strong>Estabilidad simultánea prolongada</strong><small>Medir funcionamiento sostenido de todas las fuentes.</small></div></div>
+          <div class="milestone"><span class="check wait">○</span><div><strong>Integración completa con Minecraft</strong><small>La salida de movimiento todavía requiere integración en el juego.</small></div></div>
+        </article>
+      </div>
+      <div class="callout" style="margin-top:18px"><strong>Nota de alcance:</strong> recibir varias cámaras no equivale a reconstrucción geométrica 3D. La calibración, triangulación y fusión espacial multicámara no están implementadas según el estado público documentado.</div>
+    </div>
+  </section>
+
+  <section id="distribucion">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">06 · Distribución</span><h2>Presentación pública y desarrollo privado</h2><p>El repositorio público funciona como escaparate. La separación protege los archivos de desarrollo y evita distribuir versiones incompletas como si fueran compilaciones finales.</p></div>
+      <div class="diagram"><img src="assets/diagrams/repositorios-publico-privado.svg" alt="Diagrama de separación de repositorio público de presentación y repositorio privado de desarrollo"></div>
+      <div class="grid status-grid" style="margin-top:16px">
+        <article class="card"><span class="status-label">Público</span><h3>EL-Depth-Camera-proyecto</h3><p>Documentación, identidad visual, diagramas, capturas y novedades del proyecto.</p></article>
+        <article class="card"><span class="status-label future">Privado</span><h3>Entorno de desarrollo</h3><p>Código fuente, modelos internos, scripts, pruebas, APK e instaladores. No se encuentran en este escaparate.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="preguntas">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">07 · Preguntas frecuentes</span><h2>Antes de probarlo</h2></div>
+      <div class="faq">
+        <details><summary>¿Ya puedo descargar e instalar el programa?</summary><p>Este repositorio público no contiene instaladores, APK ni compilaciones. La distribución se mantiene separada del escaparate.</p></details>
+        <details><summary>¿Ya funciona dentro de Minecraft?</summary><p>La integración completa con Minecraft figura como pendiente. El objetivo del proyecto es preparar captura y seguimiento para avatares cúbicos, pero no se debe presentar como una función terminada.</p></details>
+        <details><summary>¿Las cámaras Android reconstruyen un modelo 3D?</summary><p>No. En la fase documentada son fuentes auxiliares. No se ha implementado calibración, triangulación ni fusión geométrica 3D multicámara.</p></details>
+        <details><summary>¿Por qué el avatar del diseño es Steve holográfico?</summary><p>Porque el destino del proyecto es Minecraft. La presentación utiliza una silueta cúbica sin skin, coherente con el modelo de referencia y el entorno de juego.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="repo-panel">
+        <div><span class="kicker">Entertainment LAND · Tecnología</span><h3>Explora el repositorio público</h3><p>Consulta la documentación, el material visual y las novedades verificadas de EL Depth Camera / EL Depth Studio.</p></div>
+        <a class="button" href="https://github.com/daigorogo94/EL-Depth-Camera-proyecto" target="_blank" rel="noopener">Abrir GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong>EL Depth Camera / EL Depth Studio</strong><br>Un proyecto experimental de Entertainment LAND · © 2026</div><div><a href="NOVEDADES.md">Novedades</a> · <a href="docs/ALCANCE-Y-ROADMAP.md">Alcance técnico</a> · <a href="https://github.com/daigorogo94/EL-Depth-Camera-proyecto">GitHub</a></div></div></footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de la captura"><button id="closeLightbox" type="button">Cerrar ✕</button><img id="lightboxImage" alt="Captura ampliada del proyecto"></div>
+<script>
+  const menuToggle=document.getElementById('menuToggle');
+  const navLinks=document.getElementById('navLinks');
+  menuToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));});
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');}));
+  const lightbox=document.getElementById('lightbox');
+  const lightboxImage=document.getElementById('lightboxImage');
+  document.querySelectorAll('.shot-link').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();lightboxImage.src=link.getAttribute('href');lightboxImage.alt=link.querySelector('img').alt;lightbox.classList.add('open');document.getElementById('closeLightbox').focus();}));
+  function closeLightbox(){lightbox.classList.remove('open');lightboxImage.removeAttribute('src');}
+  document.getElementById('closeLightbox').addEventListener('click',closeLightbox);
+  lightbox.addEventListener('click',event=>{if(event.target===lightbox)closeLightbox();});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape')closeLightbox();});
+</script>
+</body>
+</html>

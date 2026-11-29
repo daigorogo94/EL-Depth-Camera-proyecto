@@ -1,5 +1,23 @@
 # Novedades de EL Depth Camera / EL Depth Studio
 
+## 29 de noviembre de 2026 · Sitio web y documentación técnica
+
+Se añadió una página web adaptable a escritorio y móvil en el archivo index.html. El sitio reúne la presentación, el flujo conceptual, la arquitectura, las capturas originales, el estado documentado y las preguntas frecuentes.
+
+### Material añadido
+- Página web de presentación con navegación adaptable, galería ampliable y secciones de proyecto.
+- Icono SVG para la identidad de EL Depth Studio.
+- Documento de alcance técnico, pruebas pendientes y hoja de ruta.
+- README reorganizado para explicar el proyecto, enlazar la página y separar el escaparate del entorno de desarrollo.
+
+### Publicación web
+El sitio está preparado para GitHub Pages. Es necesario habilitar Pages desde Settings → Pages y seleccionar la rama main con la carpeta raíz del repositorio. Hasta completar ese ajuste, el archivo web forma parte del repositorio, pero no se debe asumir que ya tiene una URL pública activa.
+
+### Alcance técnico comunicado
+Se conserva el estado descrito para Fase 4.5: cuadrícula de 1, 2 o 3 fuentes, enumeración de cámaras Windows y puente USB Android. Las verificaciones locales del protocolo ELDC/1 con flujos simulados y la validación del rig MODELO_CERO se mantienen como pruebas reportadas en la documentación.
+
+Siguen pendientes la prueba de webcam en el equipo objetivo, la transmisión con dispositivos Android físicos, la estabilidad prolongada y la integración completa con Minecraft. No se anuncia reconstrucción geométrica 3D multicámara.
+
 ## 27 de noviembre de 2026 · Presentación visual del proyecto
 
 Se organizó el escaparate público con una identidad visual coherente y material gráfico propio.
@@ -10,17 +28,7 @@ Se organizó el escaparate público con una identidad visual coherente y materia
 - Lámina que explica la separación entre el repositorio público y el privado.
 - Galería de capturas reales del desarrollo, con los rostros difuminados.
 
-### Estado técnico comunicado
-La versión de escritorio Fase 4.5 incorpora una cuadrícula de 1, 2 o 3 fuentes y un puente para recibir fotogramas Android por USB. Las pruebas locales del protocolo ELDC/1 y la validación del rig MODELO_CERO han pasado.
-
-La prueba física de la webcam dentro de la aplicación, la conexión de los dos dispositivos Android, la estabilidad prolongada y la reconstrucción 3D multicámara siguen pendientes. Las cámaras Android continúan siendo auxiliares; esta fase no realiza triangulación ni fusión geométrica 3D calibrada.
-
-### Distribución
-Este repositorio público se utiliza exclusivamente como escaparate. No contiene código fuente, APK, instaladores ni compilaciones. El desarrollo y los archivos de trabajo se alojan en el repositorio privado del titular.
-
-
-## Ajuste visual · Minecraft
-
+### Ajuste visual · Minecraft
 Se reemplazaron las figuras humanas realistas del banner y del diagrama de arquitectura por un avatar de bloques tipo Steve, sin skin y representado como holograma. El estilo visual mantiene la paleta grafito/cian y la composición limpia del escaparate.
 
-Las capturas de avance se conservan con la composición de pantalla que se recibió. Solo se difuminó el rostro en las capturas donde aparece una persona; no se añadieron modelos ni elementos a esas capturas.
+Las capturas de avance se conservan con la composición de pantalla que se recibió. Solo se difuminó el rostro en las capturas donde aparece una persona; no se añadieron modelos ni elementos decorativos a esas capturas.
